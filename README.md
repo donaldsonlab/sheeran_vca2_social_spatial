@@ -24,3 +24,6 @@ See also **zenodo link** for accompanying processed data.
 4. single_cell.py : utility functions for defining single-cell tuning profiles and related analyses
 5. decoding.py : utility functions for SVM-based linear decoding
 6. decoding_CCGP.py : utility functions for SVM-based linear decoding of CCGP
+
+### misc:
+1. miniCAM_concat_code.m : MATLAB script to concatenate behavioral videos output by UCLA Miniscope DAQ for a given recording session
